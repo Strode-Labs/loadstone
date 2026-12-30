@@ -1,0 +1,8 @@
+# n1650 runtime deps besides torch (use the box's CUDA torch build; tested on CPU with torch 2.16, upstream pins 2.9.1)
+filelock>=3.19.0
+numpy>=1.26.0
+pyarrow>=21.0.0
+rustbpe>=0.1.0
+safetensors>=0.4.0
+tiktoken>=0.11.0
+# optional: wandb (only with --run <name>), pytest (tests/)
