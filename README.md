@@ -9,7 +9,7 @@ Site: https://strodelabs.com · Research: https://strodelabs.com/research · Ask
 - 896,533,746 parameters (477M without the value-embedding tables; 435M "scaling" parameters), 20 layers, width 1280, context 2,048 tokens, vocabulary 32,768.
 - Trained from scratch on English printed before 1700 only: 11.4B tokens read (about 7.5 passes over the library), for about $35 of rented GPU time.
 - Held-out loss 2.566 (mean over two held-out book sets); our 537M pilot scored 2.920.
-- Weights: `model.safetensors` (bf16, 1.79 GB) plus `config.json` and `tokenizer/`, attached to the GitHub release `octavo-first-edition`. Licence: Apache 2.0 (`LICENSE-WEIGHTS`).
+- **Weights: https://huggingface.co/StrodeLabs/loadstone-octavo** (`model.safetensors`, bf16, 1.79 GB, sha256 `33d40109...c8345`, plus `config.json` and `tokenizer/`). Licence: Apache 2.0 (`LICENSE-WEIGHTS`).
 - It is a base model of its period: it knows nothing after 1700, shares the views of its books, and is often wrong. See `MODEL_CARD.md`.
 
 ## Research so far (single runs; repeats planned)
